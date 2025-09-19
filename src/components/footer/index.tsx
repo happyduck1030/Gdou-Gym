@@ -8,24 +8,25 @@ const Footer = () => {
         <div className="mt-16 basis-1/2 md:mt-0">
         <img src={Logo} alt="logo" className="w-20 h-20" />
          <p className="my-5">
-          We provide world class fitness equipment, trainers and classes to
-            get you to your ultimate fitness goals with ease. We provide true
-            care into each and every member.
+          广东海洋大学体育馆始建于2005年，2010年10月竣工并于11月17日正式投入使用，
+          总投资逾四千万元。体育馆坐落于主校区中心，依山傍海、气势恢宏，与周边楼群与雕塑相映成趣，
+          形成自然与人文相协调的和谐景观。馆区占地约1.4万平方米，建筑面积约13500平方米，共四层：
+          首层为主场馆，设有2397个座位，最大可容纳5717人，配置标准篮球场，可承接军训动员大会及大型演出；
+          二层设有台球室、健身房与保龄球馆；三、四层分别设有乒乓球室、武术馆与体操馆。体育馆坚持开放共享，
+          服务师生健身与校园文化建设，彰显海大的人文关怀。
         </p>
-        <p>
-          (C) 2022, Fitness Club. All Rights Reserved.
-        </p>
+        <p>© 广东海洋大学体育馆 保留所有权利</p>
         </div>
         <div className="mt-16 basis-1/4 md:mt-0">
-          <h4 className="font-bold">Links</h4>
-          <p className="my-5">Massa orci senectus</p>
-          <p className="my-5">Ed huangh iwosngf ou</p>
-          <p>Ounsnufsion fuejiu</p>
+          <h4 className="font-bold">快速链接</h4>
+          <p className="my-5">办事指南</p>
+          <p className="my-5">开放时间</p>
+          <p>交通与停车</p>
         </div>
         <div className="mt-16 basis-1/4 md:mt-0">
-         <h4 className="font-bold">Contact Us</h4>
-          <p className="my-5">Temptus using oujution risus</p>
-          <p>(333) 555-1234</p>
+         <h4 className="font-bold">联系我们</h4>
+          <p className="my-5">地址：广东海洋大学主校区·体育馆（校园中心区）</p>
+          <p>电话：0759-***-****（工作日）</p>
         </div>
       </div>
     </footer>
