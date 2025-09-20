@@ -2,9 +2,9 @@ import { JSX } from "react";
 
 export enum SelectedPage{
   Home="home",
-  Benefits="benefits",
-  ContactUs="contactus",
-  Ourclasses="ourclasses"
+  Equipment="equipment",
+  Venue="venue",
+  EventManage="eventManage"
 }
 
 export interface BenefitType{

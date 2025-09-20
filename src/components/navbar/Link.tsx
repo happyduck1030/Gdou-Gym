@@ -10,10 +10,10 @@ const Link=({
   selectedPage,
   setSelectedPage
 }:Props)=>{
-  const lowerCasePage=page.toLowerCase().replace(/ /g,"") as SelectedPage;
+  const lowerCasePage = page.toLowerCase().replace(/\s/g,"") as SelectedPage;
   // 将中文菜单映射到首页 section 的 id
-  const idMap: Record<string, string> = {
-    "首页": "banner",
+  const idMap: { [key: string]: string } = {
+    "首页": "home",
     "器材申请": "equipment",
     "场地管理": "venue",
     "赛事申请": "eventManage",

@@ -9,8 +9,8 @@ import EventApply from './pages/EventApply'
 import Home from './pages/Home'
 import Footer from './components/footer'
 function App() {
-  const [selectedPage,setSelectedPage]=useState<SelectedPage>(SelectedPage.Home)
-  const [isTopOfPage,setIsTopOfPage]=useState<boolean>(true)
+  const [selectedPage, setSelectedPage] = useState(SelectedPage.Home)
+  const [isTopOfPage, setIsTopOfPage] = useState(true)
   useEffect(()=>{
     const handleScroll=()=>{
       if(window.scrollY===0){
@@ -33,7 +33,7 @@ function App() {
         isTopOfPage={isTopOfPage}
         ></Navbar>
      <Routes>
-        <Route path="/"  element={<Home />} />
+        <Route path="/"  element={<Home setSelectedPage={setSelectedPage} />} />
        <Route path="/equipment" element={<EquipmentApply />} />
        <Route path="/venues" element={<VenueManagement />} />
        <Route path="/events" element={<EventApply />} />
